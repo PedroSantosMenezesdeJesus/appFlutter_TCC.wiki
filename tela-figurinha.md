@@ -1,6 +1,10 @@
-##Função
+## Função
 
 Com o objetivo de tornar o aplicativo mais aconchegante e acolhedor, foi disposta uma página em que várias figurinhas referentes ao jogo estão. Ao clicar em cima da imagem, o usuário é encaminhado para uma página em que se encontra um botão de download, para que caso o usuário queira baixar a imagem em seu aparelho eletrônico, isso seja possível.
+
+## Programação da tela
+
+a tela de figurinha tem a função ReadJson que pega as informações da classe de Figuras e coloca as informações em um lista vazia chamada de figuras, que colocar em um GriedView com Containers das imagens das figuras que ao clique leva a página de Figurinhas Download via um navigator, um MaterialPageRoute e um RouteSettings para levar os dados corretamente.
 
 ## Imagem da tela Figurinha
 
