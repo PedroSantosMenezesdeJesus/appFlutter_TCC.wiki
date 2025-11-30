@@ -4,7 +4,7 @@ A tela em que se encontra a história do jogo, é bem simples, contendo apenas o
 
 ## Programação da tela
 
-a
+A tela da historia usa um ScrollBar para que se possa ver tudo da tela, é RichText para o Titulo e Wrap para os paragrafos
 
 ## Imagens para representar a Tela História
 
