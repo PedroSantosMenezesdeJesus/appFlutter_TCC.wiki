@@ -4,7 +4,7 @@ Tocar a Música escolhida e controlar a duração com o slider
 
 ## Programação da tela
 
-a
+a tela de Tocar Musica possui a variavel player, sendo um AudioSource e as funçôes de formatDuration(Duration d), handlePlayPause() e tocarMusica(musica), que respectivamente formata a duração, controla o pause e play e toca a musica, a tela mostra um Image, Slider e IconButton para escutar a musica e controla a vontade do usuario.
 
 ## Imagem da tela Tocar Música
 <img width="435" height="1000" alt="image" src="https://github.com/user-attachments/assets/0c0c94e7-9834-4aae-9d4f-e044801ddf9a" />
