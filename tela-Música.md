@@ -2,6 +2,10 @@
 
 Na tela “música” o usuário é capaz de ouvir cada uma das músicas autorais desenvolvidas pela Rapportia para o jogo. Ao clicar no nome da música, o usuário pode ouvi-la.
 
+## Programação da tela
+
+a
+
 ## Imagem da tela Música
 
 <img width="435" height="1000" alt="image" src="https://github.com/user-attachments/assets/7072c4f7-188a-4633-b73b-c0be0c73037b" />
