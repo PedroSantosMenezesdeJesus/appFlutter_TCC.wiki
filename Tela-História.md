@@ -2,6 +2,10 @@
 
 A tela em que se encontra a história do jogo, é bem simples, contendo apenas o enredo usado como base para a confecção do jogo.
 
+## Programação da tela
+
+a
+
 ## Imagens para representar a Tela História
 
 <img width="476" height="1080" alt="image" src="https://github.com/user-attachments/assets/343aeeb9-67a4-4a9a-aca7-af9d53fdba01" />
