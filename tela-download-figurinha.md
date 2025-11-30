@@ -2,6 +2,10 @@
 
 permite fazer download da figurinha
 
+## Programação da tela
+
+a página de Figurinhas Download tem a função downloadFigura(BuildContext) que serve para pegar a informação da figura.link que pega a imagem do nosso drive, e cria um arquivo de imagem para ser baixado no dispositivo do usuario, essa função é chamada pelo ElevateButton, a cena se constitui de um Container com Collumns e Paddings, Text e Images
+
 ## Imagem da tela Download Figurinha
 
 <img width="435" height="1000" alt="image" src="https://github.com/user-attachments/assets/6e0ad9f0-c064-43f1-a3e9-8f95d7542828" />
