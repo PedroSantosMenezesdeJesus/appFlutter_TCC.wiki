@@ -2,6 +2,10 @@
 
 Na tela “Mapa”, o usuário consegue não apenas ter uma visão geral do mapa do jogo, como também tem a possibilidade de clicar no ícone de cada cena para ver uma imagem dela e uma descrição breve sobre ela.
 
+## Programação da tela
+
+a tela de mapa tem a função ReadJson que pega as informações da classe de mapa e coloca as informações em um lista vazia chamada de mapa, que coloca essas informações em uma tela que é um Container que dentro possui um Stack que coloca várias imagens uma sobre a outra e ao clicar em certas imagens vôce é mandando a tela de mapa descrição via um navigator, um MaterialPageRoute e um RouteSettings para levar os dados corretamente.
+
 ## Imagem da tela Mapa
 
 <img width="435" height="1000" alt="image" src="https://github.com/user-attachments/assets/2d152f21-f6fc-4810-aec1-ae33d033f949" />
