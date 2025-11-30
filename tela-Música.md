@@ -4,7 +4,7 @@ Na tela “música” o usuário é capaz de ouvir cada uma das músicas autorai
 
 ## Programação da tela
 
-a
+A tela de músicas tem função ReadJson que pega as informações da classe de musicas e coloca as informações em um lista vazia chamada de musicas,  Scrollbar, um Container, um Column, um ListView.builder para criar lista aonde se tem Cards com o nome da musica aonde ao clicar no Card leva o usuario a tela de Tocar Musica via um navigator, um MaterialPageRoute e um RouteSettings para levar os dados corretamente.
 
 ## Imagem da tela Música
 
