@@ -2,6 +2,10 @@
 
 Na página “personagens”, o usuário poderá rolar por ela e escolher entre todos os personagens do jogo, sobre qual ela gostaria de saber mais. Ao clicar em cima da imagem de quem o usuário gostaria de ver mais informações, ele será encaminhado para uma nova aba, onde se encontra uma breve descrição dele(a).
 
+## Programação da tela
+
+a
+
 ## Imagens da Tela Personagens
 
 <img width="435" height="1000" alt="image" src="https://github.com/user-attachments/assets/bc6fa759-9a2d-4cd0-9749-a835278e31f9" />
