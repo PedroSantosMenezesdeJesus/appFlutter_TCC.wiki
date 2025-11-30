@@ -8,7 +8,6 @@ A tela em que se encontra a história do jogo, é bem simples, contendo apenas o
 
 ## Widgets usadas
 
-
 Widgets | Função
 -- | --
 MaterialApp | É a base da aplicação Flutter
@@ -22,17 +21,8 @@ BottomNavigatorBar | Leva para a outras telas quando o usuário toca em um dos i
 Scrollbar | serve para que a tela não tenha problema de tamanho e possa navegar-la
 Container | Serve para guardar as informações e o Column em um container
 Expanded | Expande o Column, Row or Flex para que os Childs ocupem todo o espaço
-Slider | Criar um slider na tela que serve para ser um valor em um alcance de valores
 Text | Cria um texto na tela
 RichText | Cria um texto que inclua formatações na tela
-Image | Mostra uma imagem na tela
 Icon | Mostra um ícone na tela
-IconButton | Mostra um ícone que é interagil, tal como um botão, na tela
 Padding | Cria um widget que insere nas childs
-ElevatedButton | Cria um botão
-GestureDetector | Detectar toque para ativar uma função
-Navigator | Permite a navegação entre páginas
 Wrap | organizar os textos em linhas e colunas
-Stack | empilha imagens uma sobre a outra
-SizedBox | guarda o GridView
-GridView | coloca imagens em uma grade
