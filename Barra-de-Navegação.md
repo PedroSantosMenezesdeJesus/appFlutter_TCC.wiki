@@ -22,8 +22,8 @@ Column | Organiza os elementos verticalmente
 Row | Organiza os elementos horizontalmente
 ListView.builder | Cria a lista de forma dinâmica com base nos dados retirados do Json
 BottomNavigatorBar | Leva para a outras telas quando o usuário toca em um dos itens da barra abaixo
-Scrollbar | serve para que a tela não tenha problema de tamanho e possa navegar-la
 Container | Serve para guardar as informações e o Column em um container
 Expanded | Expande o Column, Row or Flex para que os Childs ocupem todo o espaço
 Text | Cria um texto na tela
-Image | Mostra uma imagem na tela
+Icon | Mostra um ícone na tela
+IconButton | Mostra um ícone que é interagil, tal como um botão, na tela
