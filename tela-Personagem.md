@@ -4,7 +4,7 @@ Na página “personagens”, o usuário poderá rolar por ela e escolher entre 
 
 ## Programação da tela
 
-a
+A tela de personagem tem a função ReadJson que pega as informações da classe de Personagens e coloca as informações em um lista vazia chamada de personagens, se usa um Scrollbar, um Container, um Column e um ListView.builder para criar lista aonde se tem o nome e imagem dos personagens aonde ao clicar na imagem leva o usuario a tela de personagens descrição via um navigator, um MaterialPageRoute e um RouteSettings para levar os dados corretamente.
 
 ## Imagens da Tela Personagens
 
