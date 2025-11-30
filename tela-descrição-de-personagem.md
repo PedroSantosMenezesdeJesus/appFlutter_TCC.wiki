@@ -2,6 +2,10 @@
 
 Mostra a descrição do personagem escolhido.
 
+## Programação da tela
+
+A tela de Personagem descrição tem widgets Scrollbar, um Container, um Column e Padding para mostrar os valores pegados, que foram retirados da tela de personagens e mostra o nome, imagem e descrição do personagem.
+
 ## Imagens da Tela descrição Personagens
 
 <img width="435" height="1000" alt="image" src="https://github.com/user-attachments/assets/96e51c6a-5dbe-4b48-984d-a6a5c8df2fe1" />
